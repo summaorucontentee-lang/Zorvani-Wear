@@ -165,12 +165,22 @@ textarea {
 
 .logo {
   display: flex;
-  align-items: baseline;
-  gap: 0.25rem;
-  font-size: 1.5rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
+  align-items: center;
   text-decoration: none;
+  line-height: 1;
+}
+
+.logo-img {
+  display: block;
+  height: 40px;
+  width: auto;
+  max-width: 180px;
+  object-fit: contain;
+}
+
+.footer-logo-img {
+  height: 36px;
+  margin-bottom: 0.75rem;
 }
 
 .logo-text {

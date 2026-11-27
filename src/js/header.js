@@ -23,8 +23,7 @@ export function renderHeader(activePage = '') {
     <header class="header">
       <div class="header-inner container">
         <a href="/" class="logo" aria-label="${STORE_NAME} - Home">
-          <span class="logo-text">Zorvani</span>
-          <span class="logo-accent">Wear</span>
+          <img src="/images/logo.svg" alt="Zorvani Wear" class="logo-img" width="160" height="40">
         </a>
         <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
           <span class="hamburger"></span>
@@ -78,9 +77,7 @@ export function renderFooter() {
       <div class="container footer-grid">
         <div class="footer-section">
           <h3 class="footer-heading">
-            <span class="logo-text">Zorvani</span>
-            <span class="logo-accent">Wear</span>
-          </h3>
+          <img src="/images/logo.svg" alt="Zorvani Wear" class="logo-img footer-logo-img" width="160" height="40">
           <p class="footer-desc">A demo fashion e-commerce site. All products, prices, and data are entirely fictional.</p>
         </div>
         <div class="footer-section">
