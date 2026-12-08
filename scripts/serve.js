@@ -1,4 +1,4 @@
-// Simple zero-dependency static file server for Zorvani Wear
+// Simple zero-dependency static file server for Vignesh Portfolio
 import http from 'http';
 import fs from 'fs';
 import path from 'path';
@@ -17,12 +17,12 @@ const MIME_TYPES = {
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
+  '.pdf': 'application/pdf',
   '.xml': 'application/xml',
   '.txt': 'text/plain; charset=utf-8',
 };
 
 const server = http.createServer((req, res) => {
-  // Parse URL, remove query parameters
   const parsedUrl = new URL(req.url, `http://${req.headers.host}`);
   let pathname = decodeURIComponent(parsedUrl.pathname);
 
@@ -41,7 +41,6 @@ const server = http.createServer((req, res) => {
 
   fs.stat(filePath, (err, stats) => {
     if (err || !stats.isFile()) {
-      // Try serving 404.html if exists
       const notFoundPath = path.join(ROOT, '404.html');
       if (fs.existsSync(notFoundPath)) {
         res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });

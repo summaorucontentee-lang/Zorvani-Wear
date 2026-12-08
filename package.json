@@ -1,12 +1,11 @@
 {
-  "name": "zorvani-wear",
+  "name": "vignesh-digital-marketing-portfolio",
   "version": "1.0.0",
-  "description": "Zorvani Wear (DEMO) - Fashion E-commerce Static Site",
+  "description": "Vignesh - Digital Marketing Executive Portfolio (SEO Audits, Meta Ads, Google Ads, Resume & Analytics)",
   "type": "module",
   "scripts": {
     "dev": "node scripts/serve.js",
-    "generate": "node scripts/generate-images.js",
-    "generate:data": "node scripts/generate-products.js",
+    "generate:pdfs": "node scripts/generate-pdfs.js",
     "generate:sitemap": "node scripts/generate-sitemap.js",
     "test": "node --test tests/unit/*.test.js",
     "test:e2e": "npx playwright test --config playwright.config.js",

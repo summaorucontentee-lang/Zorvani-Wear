@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="360" height="360" role="img" aria-label="Digital Marketing Executive Analytics Illustration">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="accentBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="chartArea" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Card -->
+  <rect x="16" y="16" width="328" height="328" rx="24" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Avatar Circle + V Badge -->
+  <circle cx="80" cy="76" r="28" fill="#1D4ED8" opacity="0.25"/>
+  <circle cx="80" cy="76" r="22" fill="url(#accentBlue)"/>
+  <text x="80" y="84" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF">V</text>
+
+  <!-- Profile Header -->
+  <text x="118" y="70" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">Vignesh</text>
+  <text x="118" y="90" font-family="'Segoe UI', Arial, sans-serif" font-size="12" font-weight="600" fill="#38BDF8">Digital Marketing Executive</text>
+
+  <!-- Live Status Pill -->
+  <rect x="242" y="60" width="80" height="24" rx="12" fill="#064E3B"/>
+  <circle cx="256" cy="72" r="4" fill="#10B981"/>
+  <text x="266" y="76" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700" fill="#6EE7B7">GTM Ready</text>
+
+  <!-- Growth Chart Panel -->
+  <rect x="36" y="124" width="288" height="118" rx="14" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="52" y="146" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="600" fill="#94A3B8">ORGANIC &amp; PAID GROWTH PERFORMANCE</text>
+  <path d="M52 222 L52 198 L100 186 L148 190 L196 164 L244 152 L298 134 L298 222 Z" fill="url(#chartArea)"/>
+  <path d="M52 198 L100 186 L148 190 L196 164 L244 152 L298 134" fill="none" stroke="url(#accentBlue)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="196" cy="164" r="4" fill="#38BDF8"/>
+  <circle cx="244" cy="152" r="4" fill="#38BDF8"/>
+  <circle cx="298" cy="134" r="5" fill="#10B981" stroke="#0F172A" stroke-width="2"/>
+
+  <!-- Mini Metric Chips -->
+  <rect x="36" y="256" width="88" height="62" rx="12" fill="#1E293B"/>
+  <text x="48" y="278" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">SEO AUDIT</text>
+  <text x="48" y="302" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#38BDF8">PDF Ready</text>
+
+  <rect x="136" y="256" width="88" height="62" rx="12" fill="#1E293B"/>
+  <text x="148" y="278" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">META ADS</text>
+  <text x="148" y="302" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#818CF8">FB &amp; IG</text>
+
+  <rect x="236" y="256" width="88" height="62" rx="12" fill="#1E293B"/>
+  <text x="248" y="278" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" fill="#94A3B8">GOOGLE ADS</text>
+  <text x="248" y="302" font-family="'Segoe UI', Arial, sans-serif" font-size="16" font-weight="800" fill="#34D399">Search/PMax</text>
+</svg>
